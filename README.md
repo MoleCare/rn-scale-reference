@@ -1,6 +1,6 @@
 # @molecare/scale-reference
 
-[![CI](https://github.com/MoleCare/rn-scale-reference/actions/workflows/ci.yml/badge.svg)](https://github.com/MoleCare/rn-scale-reference/actions/workflows/ci.yml)
+[![CI](https://github.com/YauhenBichel/rn-scale-reference/actions/workflows/ci.yml/badge.svg)](https://github.com/YauhenBichel/rn-scale-reference/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/@molecare/scale-reference)](https://www.npmjs.com/package/@molecare/scale-reference)
 ![types included](https://img.shields.io/npm/types/@molecare/scale-reference)
 [![licence](https://img.shields.io/badge/licence-Apache--2.0-blue)](LICENSE)
@@ -201,8 +201,8 @@ Thank you to everyone who has helped @molecare/scale-reference.
 
 The list is filled by [Contributors](./.github/workflows/contributors.yml) from
 GitHub commits, bots omitted — never hand-maintained, because a stale list is
-worse than none. [Contributor graph](https://github.com/MoleCare/rn-scale-reference/graphs/contributors) ·
-[good first issue](https://github.com/MoleCare/rn-scale-reference/labels/good%20first%20issue)
+worse than none. [Contributor graph](https://github.com/YauhenBichel/rn-scale-reference/graphs/contributors) ·
+[good first issue](https://github.com/YauhenBichel/rn-scale-reference/labels/good%20first%20issue)
 
 ## License
 
