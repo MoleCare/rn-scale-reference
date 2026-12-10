@@ -36,7 +36,7 @@ ask before writing the code.
 ## Getting set up
 
 ```bash
-git clone https://github.com/MoleCare/rn-scale-reference.git
+git clone https://github.com/YauhenBichel/rn-scale-reference.git
 cd rn-scale-reference
 npm ci
 ```

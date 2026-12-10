@@ -6,12 +6,12 @@
   "author": "Yauhen Bichel <info@molecare.co.uk> (https://www.molecare.co.uk)",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/MoleCare/rn-scale-reference.git"
+    "url": "git+https://github.com/YauhenBichel/rn-scale-reference.git"
   },
   "bugs": {
-    "url": "https://github.com/MoleCare/rn-scale-reference/issues"
+    "url": "https://github.com/YauhenBichel/rn-scale-reference/issues"
   },
-  "homepage": "https://github.com/MoleCare/rn-scale-reference#readme",
+  "homepage": "https://github.com/YauhenBichel/rn-scale-reference#readme",
   "keywords": [
     "react-native",
     "expo",

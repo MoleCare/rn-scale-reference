@@ -12,6 +12,12 @@ All notable changes to this package are recorded here. The format follows
   helper, and a two-photo comparison that declines different distances. CI
   typechecks and runs them. Not part of the published package.
 
+### Changed
+
+- The repository moved to `YauhenBichel/rn-scale-reference`. The links in the
+  package metadata and the docs point there. The package name
+  `@molecare/scale-reference` is unchanged.
+
 ## 1.0.0
 
 First public release. Breaking changes from 0.x, which was never published.
